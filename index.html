@@ -1,0 +1,289 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2299.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 10.7px 0.0px; line-height: 18.4px; font: 16.0px Helvetica; color: #000000; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 10.7px 0.0px; line-height: 18.4px; font: 16.0px Helvetica; color: #000000; -webkit-text-stroke: #000000; min-height: 19.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!doctype html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;title&gt;Christmas Countdown Calendar&lt;/title&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;style&gt;</span></p>
+<p class="p1"><span class="s1">/* ---------- BEAUTIFUL CHRISTMAS BACKGROUND ---------- */</span></p>
+<p class="p1"><span class="s1">body {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>margin: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>padding: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-family: 'Inter', sans-serif;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>background:</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>radial-gradient(circle at 20% 20%, rgba(255, 220, 150, 0.25), transparent 70%),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>radial-gradient(circle at 80% 70%, rgba(255, 200, 120, 0.20), transparent 60%),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>radial-gradient(circle at 10% 90%, rgba(255, 255, 255, 0.10), transparent 60%),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>linear-gradient(165deg, #7a001d 0%, #8b0000 25%, #5a0a0a 55%, #1f0000 100%);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>color: #f8fafc;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>min-height: 100vh;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>overflow-x: hidden;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">/* Snow &amp; Lights */</span></p>
+<p class="p1"><span class="s1">.snow-container, .twinkling-lights {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>position: fixed; top: 0; left: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>width: 100%; height: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>pointer-events: none;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.snowflake {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>position: absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-size: 1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>color: rgba(255,255,255,0.8);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>animation: fall linear infinite;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>text-shadow: 0 0 10px rgba(255,255,255,0.5);</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">@keyframes fall {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>0% { transform: translateY(-100vh); opacity: 1; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>100% { transform: translateY(100vh); opacity: 0; }</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">/* ---------- MAIN LAYOUT ---------- */</span></p>
+<p class="p1"><span class="s1">.container {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>position: relative;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>z-index: 10;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>max-width: 1100px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>margin: auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>padding: 3rem 2rem;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.header {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>padding: 2rem 0;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.main-title {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-family: 'Playfair Display', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-size: 4rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>background: linear-gradient(135deg, #ffd700, #fff, #ffd700);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>-webkit-background-clip: text;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>-webkit-text-fill-color: transparent;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>text-shadow: 0 0 40px rgba(255,215,0,0.6);</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">/* ---------- COUNTDOWN BOX ---------- */</span></p>
+<p class="p1"><span class="s1">.countdown-section {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>background: rgba(0,0,0,0.35);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>padding: 2.5rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>border-radius: 25px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>margin-bottom: 3rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>backdrop-filter: blur(15px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(255,215,0,0.35);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>text-align: center;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.countdown-timer {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>justify-content: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>gap: 2rem;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.time-unit {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>padding: 1.5rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,0.1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(255,215,0,0.4);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>border-radius: 15px;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.time-number {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-size: 2.5rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-family: 'Playfair Display', serif;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">/* ---------- CALENDAR GRID ---------- */</span></p>
+<p class="p1"><span class="s1">.calendar-grid {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>display: grid;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>grid-template-columns: repeat(auto-fit, minmax(280px,1fr));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>gap: 2rem;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.day-card {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>padding: 3rem 2rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,0.05);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>border-radius: 25px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(255,215,0,0.3);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>backdrop-filter: blur(15px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>position: relative;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>transition: 0.3s;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.day-card:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>transform: translateY(-8px) scale(1.02);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>border-color: rgba(255,215,0,0.7);</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.gift-icon {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-size: 3rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>text-align: center;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.day-number {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-family: 'Playfair Display', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-size: 2rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>margin: 1rem 0;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.reveal-button {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>text-align: center;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.mystery-text {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>color: #ffd700;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-size: 1.1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-weight: 600;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.click-hint {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-size: .9rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>opacity: .8;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-style: italic;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.activity-content {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>display: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>margin-top: 1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-size: 1.1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>line-height: 1.5;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.revealed .activity-content {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>display: block !important;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">.revealed .gift-icon {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>font-size: 3rem;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div class="snow-container" id="snowContainer"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="twinkling-lights" id="twinklingLights"&gt;&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;main class="container"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;header class="header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;h1 class="main-title"&gt;Christmas Countdown Calendar&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;p&gt;Click each gift to reveal the activity!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/header&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;section class="countdown-section"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Countdown to December 11th&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="countdown-timer"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="time-unit"&gt;&lt;span id="days" class="time-number"&gt;00&lt;/span&gt;&lt;div&gt;Days&lt;/div&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="time-unit"&gt;&lt;span id="hours" class="time-number"&gt;00&lt;/span&gt;&lt;div&gt;Hours&lt;/div&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="time-unit"&gt;&lt;span id="minutes" class="time-number"&gt;00&lt;/span&gt;&lt;div&gt;Minutes&lt;/div&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="time-unit"&gt;&lt;span id="seconds" class="time-number"&gt;00&lt;/span&gt;&lt;div&gt;Minutes&lt;/div&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;section class="calendar-grid" id="calendarGrid"&gt;&lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/main&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;script&gt;</span></p>
+<p class="p1"><span class="s1">/* Activities */</span></p>
+<p class="p1"><span class="s1">const activities = {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>1: "📸 Day 1: The first team to take a photo with Christmas decorations or featuring 5 blue or glittery objects wins!",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>2: "😂 Day 2: Christmas Meme Generator Contest",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>3: "💝 Day 3: Gratitude Wall — write what you're grateful for this year",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>4: "🍷 Day 4: Hot wine meetup at 6 PM with the team",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>5: "📸 Day 5: Team takes a Christmas-card-vibe picture and sends it to the group.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>6: "🎵 Day 6: Share your favorite Christmas song in the chat!",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>7: "🎬 Day 7: Post your favorite Christmas movie GIF!",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>8: "💃 Day 8: Just Dance Challenge",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>9: "☕ Day 9: Hot Chocolate / Coffee Break Together",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>10:"🎪 Day 10: Visit the Christmas Market Together",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>11:"🎉 Day 11: Celebration!"</span></p>
+<p class="p1"><span class="s1">};</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">/* Snow generator */</span></p>
+<p class="p1"><span class="s1">function createSnowflakes() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const container = document.getElementById("snowContainer");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const icons = ["❄","❅","❆","✨"];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>for (let i = 0; i &lt; 60; i++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let s = document.createElement("div");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>s.className = "snowflake";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>s.textContent = icons[Math.floor(Math.random()*icons.length)];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>s.style.left = Math.random()*100+"%";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>s.style.animationDuration = (3 + Math.random()*4)+"s";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>s.style.animationDelay = Math.random()*2+"s";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>container.appendChild(s);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">/* Calendar builder */</span></p>
+<p class="p1"><span class="s1">function createCalendar() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const grid = document.getElementById("calendarGrid");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>grid.innerHTML = "";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>Object.keys(activities).forEach(d =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const day = parseInt(d);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const card = document.createElement("div");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>card.classList.add("day-card");</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Day 11 is always visible</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>if (day === 11) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>card.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="gift-icon"&gt;🎉&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="day-number"&gt;Dec ${day}&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="activity-content" style="display:block;"&gt;${activities[d]}&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Day 1–10 interactive</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>card.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="gift-icon"&gt;🎁&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="day-number"&gt;Dec ${day}&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="reveal-button"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="mystery-text"&gt;🎄 Click to reveal today's activity 🎄&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="click-hint"&gt;Tap the gift ↑&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="activity-content"&gt;${activities[d]}&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>card.addEventListener("click", () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>card.classList.add("revealed");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>card.querySelector(".reveal-button").style.display = "none";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>card.querySelector(".activity-content").style.display = "block";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>card.querySelector(".gift-icon").textContent = "🎉";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>grid.appendChild(card);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">/* Countdown */</span></p>
+<p class="p1"><span class="s1">function countdown() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const now = new Date();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const target = new Date(now.getFullYear(), 11, 11);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>if (now &gt; target) target.setFullYear(now.getFullYear()+1);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const diff = target - now;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>document.getElementById("days").textContent = String(Math.floor(diff/(1000*60*60*24))).padStart(2,"0");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>document.getElementById("hours").textContent = String(Math.floor(diff/(1000*60*60)%24)).padStart(2,"0");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>document.getElementById("minutes").textContent = String(Math.floor(diff/(1000*60)%60)).padStart(2,"0");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>document.getElementById("seconds").textContent = String(Math.floor(diff/1000%60)).padStart(2,"0");</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">/* Initialize */</span></p>
+<p class="p1"><span class="s1">document.addEventListener("DOMContentLoaded", () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>createSnowflakes();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>createCalendar();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>countdown();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>setInterval(countdown, 1000);</span></p>
+<p class="p1"><span class="s1">});</span></p>
+<p class="p1"><span class="s1">&lt;/script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
